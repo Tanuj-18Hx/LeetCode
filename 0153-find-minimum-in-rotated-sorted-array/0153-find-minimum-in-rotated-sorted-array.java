@@ -4,16 +4,7 @@ class Solution {
         int r = nums.length -1 ;
         int last = nums[nums.length - 1];
         int ans = -1 ;
-
-        // while(l<=r){
-        //     if(nums[r]<=last){
-        //         ans = nums[r];
-        //         r--;
-        //     }
-        //     else l++;
-        // }
-         
-
+        
           while(l<=r){
             int mid = l + (r-l)/2;
             if(nums[mid]<=last){
@@ -23,6 +14,5 @@ class Solution {
             else l = mid +1;
         }
         return ans ;
-
     }
 }
