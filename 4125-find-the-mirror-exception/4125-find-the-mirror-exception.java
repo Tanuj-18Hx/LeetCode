@@ -1,6 +1,5 @@
 class Solution {
     public int findMirrorException(int[] nums) {
-
         HashSet <Integer> set = new HashSet<>() ;
 
         for(int x : nums){
