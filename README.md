@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/Tanuj-18Hx/LeetCode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Tanuj-18Hx/LeetCode/tree/master/0412-fizz-buzz) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Tanuj-18Hx/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Tanuj-18Hx/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Tanuj-18Hx/LeetCode/tree/master/0836-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/Tanuj-18Hx/LeetCode/tree/master/1025-divisor-game) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Tanuj-18Hx/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Tanuj-18Hx/LeetCode/tree/master/0191-number-of-1-bits) |
+| [0672-bulb-switcher-ii](https://github.com/Tanuj-18Hx/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [2351-first-letter-to-appear-twice](https://github.com/Tanuj-18Hx/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Tanuj-18Hx/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Tanuj-18Hx/LeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -415,4 +417,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Tanuj-18Hx/LeetCode/tree/master/0950-reveal-cards-in-increasing-order) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Tanuj-18Hx/LeetCode/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Tanuj-18Hx/LeetCode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
