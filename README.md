@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0176-second-highest-salary](https://github.com/Tanuj-18Hx/LeetCode/tree/master/0176-second-highest-salary) |
 | [0584-find-customer-referee](https://github.com/Tanuj-18Hx/LeetCode/tree/master/0584-find-customer-referee) |
+| [1661-average-time-of-process-per-machine](https://github.com/Tanuj-18Hx/LeetCode/tree/master/1661-average-time-of-process-per-machine) |
 ## Binary Search
 |  |
 | ------- |
